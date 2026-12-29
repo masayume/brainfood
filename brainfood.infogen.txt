@@ -783,6 +783,8 @@ When we lack real problems, we create imaginary ones; when we lack meaningful wo
 “Tolerate genius. My observation has been that mediocre men recognize genius, resent it, and feel compelled to destroy it.
 There are very few men of genius. But we need all we can find. Almost without exception, they are disagreeable. Don't destroy them. They lay golden eggs.” - David Ogilvy
 ====
+“Only mediocre people can be at their best all the time.” - Ben Johnson
+====
 “It's so simple, yet makes such a difference. Pretend that every single person you meet has a sign around his or her neck that says, 'Make me feel important.'” - Mary Kay Ash
 ====
 “Many of the problems I hear don’t require me to offer solutions. I solve most of them by just listening and letting the involved party do the talking.” - Mary Kay Ash
@@ -1266,6 +1268,8 @@ Make a little progress today on your most important objective. Repeat tomorrow."
 “Give people what they want in a way they're not expecting.”
 ====
 Most complexity is unnecessary, but we manage it instead of removing it because deletion requires courage that addition doesn't.
+====
+"Pain nourishes courage. You can't be brave if you've only had wonderful things happen to you." - Mary Tyler Moore
 ====
 Complexity increases because adding is easy and removing is dangerous.
 Whenever there's a problem, we add: a new person, requirement, or process. We never subtract.
@@ -2567,6 +2571,8 @@ Nine sources of advantage:
 ====
 “If you're busy showing off your brains, you're probably not listening closely enough, thinking hard enough or reaching the smartest conclusions.” - Strauss Zelnick
 ====
+The most valuable part of pursuing a goal has nothing to do with achieving it.
+====
 Dysrationalia: Just because someone is intelligent, doesn’t mean their intelligence is pursuing intelligent goals. Many genius-level intellects are put into the service of idiotic delusions.
 ====
 Gibson's Law: In matters of law and policy, anyone can find a subject-matter expert who supports their view, because having a PhD doesn’t necessarily make someone right, it often just makes them more skilled at being wrong.
@@ -2915,6 +2921,8 @@ Normalcy Bias: Underestimating the odds of disaster because it’s comforting to
 ====
 “It's a lot easier than you think to 'beat the odds' because the odds are based on average people. Show up and elevate.” - Dr. Julie Gurner 
 ====
+Most mistakes come from chasing a short-term win and missing the long-term cost.
+====
 Actor-Observer Asymmetry: We judge others based solely on their actions, but when judging ourselves we have an internal dialogue that justifies our mistakes and bad decisions.
 ====
 The 90-9-1 Rule: In social media networks, 90% of users just read content, 9% of users contribute a little content, and 1% of users contribute almost all the content. Gives a false impression of what ideas are popular or “average.”
@@ -2944,6 +2952,8 @@ Behavioral Inevitability: “History never repeats itself; man always does.” �
 Apophenia: A tendency to perceive correlations between unrelated things, because your mind can only deal with tiny sample sizes and assuming things are correlated creates easy/comforting explanations of how the world works.
 ====
 Self-Handicapping: Avoiding effort because you don’t want to deal with the emotional pain of that effort failing.
+====
+“The gap between average and elite is effort on bad days.” - Keith Allen
 ====
 Hanlon’s Razor: “Never attribute to malice that which can be adequately explained by stupidity.”
 ====
@@ -4963,6 +4973,8 @@ Time expands when we eliminate interruptions - our attention, not the clock, ult
 ====
 Opposable thumbs let us hang on, story told us what to hang on to. Story is what allowed us to envision the future and so prepare for the unexpected. In the same way that food tastes good so we'll eat it, stories are entertaining so we'll pay attention to them. - Lisa Cron
 ====
+“Iconic doesn’t mean invincible, and brands that stop being invested in stop being relevant.” - Steve Cahillane, Kraft Heinz CEO 
+====
 Your body reflects what you eat. Your mind reflects what you consume.
 For a healthy body, choose whole foods. For a sharp mind, choose lasting knowledge. What’s lasting knowledge?
 It’s wisdom that endures: Timeless principles, foundational ideas, and insights that remain relevant for years, not hours. Before diving into the news or scrolling through feeds, ask: “Will this still matter next year?” If not, it’s probably mental junk food. The sugar high will leave you craving even more. Avoid mental junk food. Feed your mind substance. Your future self will thank you.
@@ -5861,6 +5873,8 @@ Jordy’s Law: “Discussions aren’t settled on the internet, it continues unt
 Law of Exclamation: “The more exclamation points used in an email (or other posting), the more likely it is a complete lie. This is also true for excessive capital letters.”
 ====
 Law of Fakery: “Anything fake which attracts enough attention will have some people vehemently proclaiming it’s real. Anything real which attracts enough attention will have some people vehemently proclaiming it’s fake. (Corollary: If the creator confesses that it was fake, some people will still claim it’s real and call the confession a fake.)”
+====
+“Nothing gives you a clearer look into someone than how they misinterpret things. Every misinterpretation is a confession.” - Dylan O’Sullivan
 ====
 Law of Go FAQ Yourself: “People will repeat a question answered in a given forum’s FAQ at least once a week.”
 ====
